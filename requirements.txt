@@ -1,0 +1,7 @@
+streamlit
+python-pptx
+langchain
+langchain-community
+langchain-huggingface
+huggingface-hub
+requests
